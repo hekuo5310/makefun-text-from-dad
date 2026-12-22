@@ -5,7 +5,8 @@
 // then stacks the three orders every dad issues (eat, check
 // the oil, call when you get there), and closes by threatening
 // a sequel nobody asked for. Each clause is shorter than the
-// worry behind it, which is exactly how dads text.
+// worry behind it, which is exactly how dads text: the love
+// is in the checklist, never in the punctuation.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
